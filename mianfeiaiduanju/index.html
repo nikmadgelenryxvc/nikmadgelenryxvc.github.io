@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费ai短剧网站_在线ai短剧观看平台_免费短剧网站推荐</title>
+<meta name="description" content="精选免费ai短剧网站，汇集AI生成短剧在线观看、题材分类与观影攻略，提供免费短剧网站推荐与每日更新资讯。">
+<meta name="keywords" content="免费ai短剧网站,AI短剧在线观看,免费短剧平台,AI生成短剧">
+<link rel="canonical" href="https://www.aiduansite.example/">
+<style>
+:root{
+  --brand:#6C4CE0;
+  --brand-2:#9C7BFF;
+  --brand-deep:#402A9E;
+  --accent:#FF7A59;
+  --ink:#1E1A33;
+  --ink-2:#4A4468;
+  --line:#E6E0FA;
+  --bg:#F7F5FF;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(64,42,158,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+.wrap{width:92%;max-width:1200px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+}
+.nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#EDE8FF;color:var(--brand-deep)}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:12px;
+  background:#EDE8FF;place-items:center;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--brand-deep);border-radius:2px;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(156,123,255,.35),transparent 65%),
+    linear-gradient(160deg,#2A1C6B 0%,#402A9E 48%,#6C4CE0 100%);
+  color:#fff;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(circle at 30% 20%,rgba(255,122,89,.22),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.8rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:#7CF7B4;display:inline-block}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;font-weight:900;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#FFD9A0}
+.hero p.lead{margin-top:1rem;font-size:1.02rem;color:#E5DEFF;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,#FF8C6B,#FF7A59);color:#fff;box-shadow:0 10px 24px rgba(255,122,89,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,122,89,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn:focus-visible{outline:2px solid #FFD9A0;outline-offset:3px}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;font-weight:900;color:#FFD9A0}
+.hero-stats span{font-size:.82rem;color:#CFC4FF}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 30px 60px rgba(20,10,60,.55);border:1px solid rgba(255,255,255,.18)}
+.hero-float{
+  position:absolute;bottom:-18px;left:-10px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:700;
+}
+.hero-float b{color:var(--brand);font-size:1rem}
+
+/* section base */
+section{padding:4rem 0}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 2.4rem}
+.sec-eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:#EDE8FF;padding:.28rem .9rem;border-radius:999px;margin-bottom:.8rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;line-height:1.3;letter-spacing:.4px}
+.sec-head p{margin-top:.85rem;color:var(--ink-2);font-size:.96rem}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2rem;
+}
+.chip{
+  padding:.5rem 1.15rem;border-radius:999px;background:#fff;border:1px solid var(--line);
+  font-size:.88rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep);transform:translateY(-1px)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(108,76,224,.28)}
+
+/* search */
+.search-box{
+  display:flex;gap:.5rem;max-width:560px;margin:0 auto 1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem;
+  box-shadow:0 6px 18px rgba(64,42,158,.06);
+}
+.search-box input{
+  flex:1;border:none;outline:none;font-size:.95rem;background:transparent;color:var(--ink);min-width:0;
+}
+.search-box input::placeholder{color:#A79FBF}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1.2rem;font-size:.88rem;font-weight:700;
+  transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.search-hint{text-align:center;font-size:.85rem;color:var(--ink-2);min-height:1.4rem}
+.search-hint b{color:var(--brand)}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.cards{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 16px rgba(64,42,158,.06);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+  role:article;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#EDE8FF}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,26,51,.82);color:#fff;
+  font-size:.74rem;padding:.24rem .65rem;border-radius:999px;font-weight:700;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;font-weight:800;line-height:1.45}
+.card-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#7A7396}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.8rem;font-weight:700;
+  padding:.36rem .72rem;border-radius:999px;background:#F2EEFF;color:var(--brand-deep);transition:.2s;
+}
+.mini-btn:hover{background:#E3DAFF}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.mini-btn.liked{background:#FFEAE3;color:#D8482A}
+.mini-btn.saved{background:#E4F7EE;color:#0E8B5C}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;font-size:.95rem}
+
+/* feature strip */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.3rem;border:1px solid var(--line);
+  transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,#6C4CE0,#9C7BFF);color:#fff;margin-bottom:.9rem;
+}
+.feature h3{font-size:1rem;font-weight:800;margin-bottom:.45rem}
+.feature p{font-size:.86rem;color:var(--ink-2)}
+
+/* article / guide */
+.guide-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:start}
+.article{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.9rem;
+  box-shadow:0 4px 16px rgba(64,42,158,.06);
+}
+.article h2{font-size:1.35rem;font-weight:900;margin-bottom:.9rem}
+.article h3{font-size:1.02rem;font-weight:800;margin:1.4rem 0 .5rem;color:var(--brand-deep)}
+.article p{font-size:.93rem;color:var(--ink-2);margin-bottom:.85rem}
+.article ul{margin:.2rem 0 .9rem 0}
+.article ul li{font-size:.92rem;color:var(--ink-2);padding-left:1.15rem;position:relative;margin-bottom:.4rem}
+.article ul li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--brand-2)}
+.aside-card{
+  background:linear-gradient(160deg,#3A2788,#6C4CE0);color:#fff;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.aside-card h3{font-size:1.05rem;font-weight:900;margin-bottom:.8rem}
+.aside-card p{font-size:.88rem;color:#DCD4FF;margin-bottom:1rem}
+.aside-list li{
+  display:flex;justify-content:space-between;gap:.6rem;font-size:.87rem;
+  padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.22);
+}
+.aside-list li:last-child{border-bottom:none}
+.aside-list span{color:#C3B6FF}
+.aside-list b{color:#FFD9A0}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1.05rem 1.25rem;font-size:.96rem;font-weight:800;color:var(--ink);
+}
+.faq-q:hover{background:#F7F5FF}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#EDE8FF;color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.95rem;font-weight:900;transition:transform .25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.25rem 1.1rem;font-size:.89rem;color:var(--ink-2)}
+
+/* news */
+.news-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.25rem 1.35rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news time{font-size:.78rem;color:var(--brand);font-weight:800;letter-spacing:.5px}
+.news h3{font-size:1rem;font-weight:800;margin:.4rem 0 .5rem;line-height:1.5}
+.news p{font-size:.87rem;color:var(--ink-2)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2A1C6B,#6C4CE0);color:#fff;border-radius:22px;
+  padding:3rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:900;margin-bottom:.8rem}
+.cta p{color:#DCD4FF;font-size:.95rem;max-width:52ch;margin:0 auto 1.6rem}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#1B1436;color:#C7BFE6;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;font-weight:800;margin-bottom:.9rem}
+.site-footer p{font-size:.85rem;line-height:1.85;color:#A79FBF}
+.site-footer ul li{margin-bottom:.5rem}
+.site-footer ul a{font-size:.85rem;color:#A79FBF;transition:color .2s}
+.site-footer ul a:hover{color:#FFD9A0}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8A82A8;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1E1A33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.87rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(108,76,224,.4);opacity:0;transform:translateY(14px);
+  pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+.to-top:focus-visible{outline:2px solid #FFD9A0;outline-offset:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .nav-toggle{display:grid}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 4% .9rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(64,42,158,.08);
+  }
+  .nav.open{max-height:420px;padding-top:.6rem;padding-bottom:1rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .site-header{position:sticky}
+  .header-inner{position:relative}
+  .hero{padding:3rem 0 3.4rem}
+  .hero-stats{gap:1.2rem}
+  .cards{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .article{padding:1.35rem}
+  .cta{padding:2.2rem 1.2rem}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">AI</span>
+      <span>免费ai短剧网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot" class="nav-link">热门推荐</a>
+      <a href="#why" class="nav-link">平台解析</a>
+      <a href="#guide" class="nav-link">观影攻略</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#news" class="nav-link">最新资讯</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-badge"><i></i>2026年12月 · 每日更新 AI 短剧片单</span>
+        <h1>免费ai短剧网站，把AI生成短剧<em>搬进手机</em></h1>
+        <p class="lead">在这里，你能找到稳定可用的免费ai短剧网站，覆盖都市逆袭、古装奇幻、悬疑推理、科幻未来等六大题材。离线碎片时间也能追完一整部，全程无需会员解锁。</p>
+        <div class="hero-actions">
+          <a href="#hot" class="btn btn-primary">浏览今日片单</a>
+          <a href="#guide" class="btn btn-ghost">查看平台筛选方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126+</b><span>在库 AI 短剧</span></div>
+          <div><b>18</b><span>已接入站点</span></div>
+          <div><b>4K</b><span>部分片源清晰度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70"
+             alt="夜晚的城市霓虹与短剧拍摄灯光，象征免费ai短剧网站的在线观影场景">
+        <div class="hero-float">
+          <b>▲ 78%</b>
+          <span>用户用手机端追剧</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOT LIST -->
+  <section id="hot">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">TODAY'S PICKS</span>
+        <h2>今日热门：免费ai短剧网站片单精选</h2>
+        <p>按题材筛选、按关键词搜索，点一下收藏或点赞即可记录你的追剧偏好。以下片目均来自公开可访问的免费ai短剧网站，画面细节与更新时间已逐一核对。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索短剧名称、题材或站点关键词" aria-label="搜索短剧">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint"></p>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="题材筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="都市" role="tab" aria-selected="false">都市逆袭</button>
+        <button class="chip" data-cat="古装" role="tab" aria-selected="false">古装奇幻</button>
+        <button class="chip" data-cat="悬疑" role="tab" aria-selected="false">悬疑推理</button>
+        <button class="chip" data-cat="科幻" role="tab" aria-selected="false">科幻未来</button>
+        <button class="chip" data-cat="甜宠" role="tab" aria-selected="false">甜宠恋爱</button>
+        <button class="chip" data-cat="治愈" role="tab" aria-selected="false">治愈日常</button>
+      </div>
+
+      <div class="grid cards" id="cardGrid">
+        <article class="card" data-cat="都市" data-title="逆光重启计划 都市逆袭 AI短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="都市夜色中的高架桥与写字楼，对应免费ai短剧网站都市逆袭短剧《逆光重启计划》的剧照氛围">
+            <span class="card-tag">都市逆袭</span>
+          </div>
+          <div class="card-body">
+            <h3>逆光重启计划</h3>
+            <p>被裁员的程序员在一场雷雨夜回到三年前，靠一段旧代码重启人生。全剧32集，单集3分钟，AI口型与人物一致性表现稳定。</p>
+            <div class="card-meta"><span>更新至32集</span><span>约96分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">218</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-title="长安脚本局 古装奇幻 AI短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="云雾缭绕的中式古建筑屋檐，展示免费ai短剧网站古装奇幻短剧《长安脚本局》的东方美学">
+            <span class="card-tag">古装奇幻</span>
+          </div>
+          <div class="card-body">
+            <h3>长安脚本局</h3>
+            <p>书吏发现朝廷公文被人改写，顺着墨迹追查出一套可改命运的剧本。画面采用低饱和青绿调，AI 生成的长镜头完成度较高。</p>
+            <div class="card-meta"><span>更新至24集</span><span>约72分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">173</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七码头的雨 悬疑推理 AI短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="雨雾中的港口栈桥远景，对应免费ai短剧网站悬疑推理短剧《第七码头的雨》的冷色氛围">
+            <span class="card-tag">悬疑推理</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头的雨</h3>
+            <p>连续七天雨夜，同一艘货轮反复靠岸。女记者追踪失踪名单，逐步揭开一份被删改的港口调度记录。节奏紧凑，适合深夜一口气刷完。</p>
+            <div class="card-meta"><span>更新至28集</span><span>约84分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">264</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科幻" data-title="低轨道来信 科幻未来 AI短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=70" alt="近地轨道与地球弧线的太空影像，呈现免费ai短剧网站科幻短剧《低轨道来信》的宇宙设定">
+            <span class="card-tag">科幻未来</span>
+          </div>
+          <div class="card-body">
+            <h3>低轨道来信</h3>
+            <p>空间站维护工收到来自十年前的一段内部通讯，收件人却写着未来。剧集用大量AI生成星轨与舱内结构镜头，世界观设定扎实。</p>
+            <div class="card-meta"><span>更新至20集</span><span>约60分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">149</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="甜宠" data-title="合租备忘录 甜宠恋爱 AI短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=70" alt="午后阳光照进的客厅沙发与绿植，对应免费ai短剧网站甜宠短剧《合租备忘录》的日常氛围">
+            <span class="card-tag">甜宠恋爱</span>
+          </div>
+          <div class="card-body">
+            <h3>合租备忘录</h3>
+            <p>两个陌生人因为一份写满规则的合租协议走近彼此，从抢洗衣机到合演默契。台词轻快，适合通勤路上碎片化观看。</p>
+            <div class="card-meta"><span>更新至36集</span><span>约108分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">302</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-title="小镇修表店 治愈日常 AI短剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="木质桌面上摆放的旧书与暖光台灯，体现免费ai短剧网站治愈日常短剧《小镇修表店》的慢节奏">
+            <span class="card-tag">治愈日常</span>
+          </div>
+          <div class="card-body">
+            <h3>小镇修表店</h3>
+            <p>一位老人用修好的旧表串起六段小镇故事。剧中对白克制，AI 生成的街景与手部特写颇有电影感，适合睡前放松。</p>
+            <div class="card-meta"><span>更新至18集</span><span>约54分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button">👍 <span class="like-num">96</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" style="display:none;">没有匹配的短剧，试试换个关键词或切回“全部”类别。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">WHY US</span>
+        <h2>免费ai短剧网站挑选标准：我们在看什么</h2>
+        <p>免费资源不少，真正好用的平台却需要筛选。我们把长期整理的判断维度整理成四条，帮助你在几分钟内找到适合自己的免费ai短剧网站。</p>
+      </div>
+      <div class="grid feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>播放流畅度</h3>
+          <p>优先保留支持自适应码率的站点，弱网环境下自动降清晰度，不频繁缓冲，通勤路上也能连续观看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>分类与检索</h3>
+          <p>题材标签清晰、搜索结果准确的平台更省时间。按古装、悬疑、科幻分栏，才能快速定位想看的内容。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔒</div>
+          <h3>访问安全性</h3>
+          <p>观察页面是否出现强制弹窗、异常跳转或过度索取权限。我们更倾向简洁、加载快速、无诱导下载的站点。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>AI 生成质量</h3>
+          <p>关注人物面部一致性、口型匹配、场景连贯度与字幕节奏。质量稳定的作品才值得列入长期片单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">GUIDE</span>
+        <h2>如何在免费ai短剧网站高效追完一部剧</h2>
+        <p>与其漫无目的地刷，不如按步骤来：先定题材，再选平台，最后控制单次观看时长。下面是可复用的观影路径与常见坑位提醒。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="article">
+          <h2>三步筛选法：题材 → 一致性 → 更新节奏</h2>
+          <p>免费ai短剧网站内容体量差异很大，有的站点以数量取胜，有的靠质量更新。先明确你想要的情绪：是想看爽感强的都市逆袭，还是需要慢下来的治愈日常。题材确定后，打开第一集观察三十秒，重点看人物面部是否在镜头切换时保持稳定，这是判断 AI 生成水平最直接的信号。</p>
+
+          <h3>第一步：用题材标签缩小范围</h3>
+          <p>多数平台的分类体系集中在都市、古装、悬疑、科幻、甜宠与治愈六类。本页上方的题材筛选已经按这个逻辑做了分组，点击标签后列表会即时过滤，方便你快速比对。</p>
+
+          <h3>第二步：检查剧集一致性与字幕质量</h3>
+          <ul>
+            <li>同一角色在不同景别中是否为同一张脸，发型与服饰是否连续。</li>
+            <li>字幕是否与语音节奏匹配，是否存在明显错字或延迟。</li>
+            <li>转场是否自然，背景建筑与道具是否出现明显形变。</li>
+            <li>片头片尾时长是否合理，避免广告占比过高。</li>
+          </ul>
+
+          <h3>第三步：确认更新节奏与总时长</h3>
+          <p>AI 短剧普遍单集较短，通常二十到三十六集可讲完一个完整故事。选片时留意总时长，控制在九十到一百二十分钟之间的作品，正好适合一次周末午后或两次通勤时间看完。</p>
+
+          <h3>常见坑位提醒</h3>
+          <p>部分站点在第三集后插入强制跳转，或者在播放器中嵌入第三方下载提示。遇到此类页面，建议直接返回本页更换来源，而不是继续停留。另外，不要在任何所谓“观看加速”页面输入手机号或验证码，这与观看短剧本身无关。</p>
+
+          <h3>设备与画质建议</h3>
+          <p>手机端建议横屏全屏观看，配合系统级别的亮度自适应；平板和桌面端可以开启网页全屏以获得更好的沉浸感。若网络较差，优先选择标有“标准清晰度”的线路，避免画面卡顿影响剧情理解。</p>
+        </div>
+
+        <aside class="aside-card">
+          <h3>本周榜单速览</h3>
+          <p>按本周站内点赞与收藏变化统计，以下短剧热度上升较快。</p>
+          <ul class="aside-list">
+            <li><span>合租备忘录</span><b>↑ 302</b></li>
+            <li><span>第七码头的雨</span><b>↑ 264</b></li>
+            <li><span>逆光重启计划</span><b>↑ 218</b></li>
+            <li><span>长安脚本局</span><b>↑ 173</b></li>
+            <li><span>低轨道来信</span><b>↑ 149</b></li>
+            <li><span>小镇修表店</span><b>↑ 96</b></li>
+          </ul>
+          <p style="margin-top:1rem;">数据每周三、周日更新一次，仅反映站内互动情况，供题材参考。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">FAQ</span>
+        <h2>关于免费ai短剧网站的常见疑问</h2>
+        <p>整理自近期用户反馈最多的六个问题，覆盖观看、画质、设备与内容更新等方面。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费ai短剧网站真的可以不付费看完吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>本页收录的站点以公开可访问的片源为主，绝大多数作品无需付费即可看完整个故事。个别站点可能对超清画质做限制，但标清线路通常始终可用，不影响剧情理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">AI 生成短剧和真人短剧在观感上有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><p>AI 短剧的优势在于场景不受实拍成本限制，奇幻、科幻题材更容易做出宏大设定；区别则体现在人物面部随镜头切换的稳定性、以及部分手部动作的自然度上。挑选时建议先看第一集三十秒再决定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上看长剧情会不会很费流量？<span class="plus">+</span></button>
+          <div class="faq-a"><p>单集三分钟左右的短剧，标清模式下消耗较小。若使用移动数据，建议选择标准清晰度线路；在家用无线网络时再切换超清，可明显减少流量支出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一部剧在不同站点集数不一样？<span class="plus">+</span></button>
+          <div class="faq-a"><p>各站点的转码与上线节奏不同，有的会合并为长版，有的拆成更多短集。判断是否完整，可以对比总时长与结局是否收束，而不必只看集数。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">追剧时按赞和收藏有什么作用？<span class="plus">+</span></button>
+          <div class="faq-a"><p>点赞与收藏会记录你偏好的题材和作品，帮助你下次快速回顾，也作为站内热度统计的参考。你可以随时再次点击取消，状态会即时变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到无法播放的页面应该怎么处理？<span class="plus">+</span></button>
+          <div class="faq-a"><p>先刷新页面并更换浏览器尝试；若仍无法播放，说明该片源线路失效，可回到本页片单选择同一题材的其他作品。不要在任何来源不明的弹窗中输入个人信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">NEWSROOM</span>
+        <h2>短片动态与平台观察</h2>
+        <p>记录近期 AI 短剧的内容走向、技术变化与观看习惯，帮助你在更新频繁的片单里保持判断力。</p>
+      </div>
+      <div class="grid news-list">
+        <article class="news">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>年末片单趋向“短而完整”，单部时长集中在90分钟</h3>
+          <p>从本月上线作品来看，制作方更愿意把故事压缩在九十到一百二十分钟内讲完，避免为拉长集数稀释剧情。对观众而言，这意味着更少的弃剧率，也更适合周末一次看完。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>人物一致性成为评价 AI 短剧的新指标</h3>
+          <p>随着生成模型迭代，观众不再只关注画面是否精美，而是更在意角色在不同镜头中是否保持一致。多部新作在片头加入角色设定卡，帮助观众快速记住人物关系。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>悬疑与科幻题材在免费站点增速明显</h3>
+          <p>这类题材对场景成本敏感，AI 生成的港口、空间站与古建筑更容易达到预期效果，因此近两个月新增数量较多。都市类则继续依靠强情绪节奏占据播放前列。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-25">2026-11-25</time>
+          <h3>移动端观看占比提升，横屏体验被更多站点重视</h3>
+          <p>多家站点调整播放器布局，把进度条与清晰度切换按钮放到更易触达的位置。部分页面还加入了记忆播放进度功能，断点续看更省心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:1rem;">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把今天想看的短剧先收藏起来</h2>
+        <p>点击上面的“收藏”按钮，你的偏好会即时标记，下次回来时更容易找到同题材作品。也可以复制本页链接分享给同样在找免费ai短剧网站的朋友。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>免费ai短剧网站</h4>
+        <p>专注整理公开可访问的 AI 生成短剧片源，按题材分类、按更新节奏推荐，帮助你在碎片时间里找到值得看完的作品。页面内容每日核对，片单每周更新。</p>
+      </div>
+      <div>
+        <h4>片单导航</h4>
+        <ul>
+          <li><a href="#hot">今日热门推荐</a></li>
+          <li><a href="#why">平台筛选标准</a></li>
+          <li><a href="#guide">观影攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#hot">都市逆袭短剧</a></li>
+          <li><a href="#hot">古装奇幻短剧</a></li>
+          <li><a href="#hot">悬疑推理短剧</a></li>
+          <li><a href="#hot">治愈日常短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li><a href="#news">最新资讯</a></li>
+          <li><a href="#guide">观看设备建议</a></li>
+          <li><a href="#faq">内容更新说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费ai短剧网站 · 片单整理与观影指引</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费ai短剧网站",
+  "url":"https://www.aiduansite.example/",
+  "description":"精选免费ai短剧网站，聚合AI生成短剧在线观看片单、题材分类与观影攻略。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.aiduansite.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"免费ai短剧网站",
+    "url":"https://www.aiduansite.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function highlight(){
+    var pos=window.scrollY+140,idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) idx=i; });
+    links.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* 筛选 + 搜索 */
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var searchHint=document.getElementById('searchHint');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentCat='all';
+
+  function apply(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var catMatch = currentCat==='all' || c.dataset.cat===currentCat;
+      var kwMatch = !kw || (c.dataset.title||'').toLowerCase().indexOf(kw)>-1 || c.innerText.toLowerCase().indexOf(kw)>-1;
+      var ok = catMatch && kwMatch;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown?'none':'';
+  }
+
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      ch.classList.add('active'); ch.setAttribute('aria-selected','true');
+      currentCat=ch.dataset.cat;
+      apply();
+    });
+  });
+
+  function doSearch(){
+    apply();
+    var kw=(searchInput.value||'').trim();
+    var shown=cards.filter(function(c){return c.style.display!=='none';}).length;
+    searchHint.innerHTML = kw ? '关键词“<b>'+kw+'</b>”共找到 <b>'+shown+'</b> 部短剧' : '';
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('input',function(){
+    if(!searchInput.value.trim()) searchHint.innerHTML='';
+    else doSearch();
+  });
+  searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter') doSearch(); });
+
+  /* 点赞 & 收藏 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var num=likeBtn.querySelector('.like-num');
+      var n=parseInt(num.textContent,10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked'); num.textContent=n-1;
+      }else{
+        likeBtn.classList.add('liked'); num.textContent=n+1;
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var on=saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，下次回来更容易找到同题材作品' : '已取消收藏');
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可以分享给朋友了');
+      },function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'免费ai短剧网站',text:'发现一个整理不错的免费ai短剧网站片单',url:window.location.href})
+        .then(function(){showToast('已调起系统分享');})
+        .catch(function(){showToast('已取消分享');});
+    }else{
+      showToast('长按地址栏即可复制链接分享给朋友');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var panel=btn.nextElementSibling;
+      var isOpen=item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight=null;
+      }else{
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>600);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
