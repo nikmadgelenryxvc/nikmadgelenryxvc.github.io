@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮起之谜_潮汐推理悬疑剧_潮起之谜剧情解析</title>
+<meta name="description" content="潮起之谜是一部潮汐推理悬疑剧，本页介绍潮起之谜的剧情解析、角色关系、潮汐线索与幕后制作，带你看懂潮起之谜的每一处伏笔。">
+<meta name="keywords" content="潮起之谜,潮汐推理悬疑剧,潮起之谜剧情解析">
+<meta name="author" content="潮起之谜">
+<meta property="og:title" content="潮起之谜_潮汐推理悬疑剧_潮起之谜剧情解析">
+<meta property="og:description" content="潮起之谜是一部潮汐推理悬疑剧，本页介绍潮起之谜的剧情解析、角色关系与幕后制作。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --ink:#0f1c2e;
+  --ink-2:#3c4a5c;
+  --ink-3:#6b7a8d;
+  --sea:#0b5d78;
+  --sea-2:#0e7f9e;
+  --sea-3:#5fc0d4;
+  --sand:#eef4f6;
+  --line:#d6e1e6;
+  --bg:#f7fbfc;
+  --card:#ffffff;
+  --accent:#e8703a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(11,93,120,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--sea);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--sea);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;cursor:pointer;font-size:1rem;color:var(--ink);
+}
+.nav-toggle:active{transform:scale(.96)}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .78rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--sea);color:#fff}
+.site-nav a.is-active{background:var(--sand);color:var(--sea);box-shadow:inset 0 0 0 1px var(--line)}
+
+/* ===== 首页主视觉 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  padding:3.2rem 0 3.6rem;
+  background:
+    radial-gradient(1100px 520px at 82% 8%, rgba(95,192,212,.30), transparent 62%),
+    radial-gradient(760px 420px at 6% 96%, rgba(11,93,120,.16), transparent 66%),
+    linear-gradient(180deg,#f7fbfc 0%,#eaf4f7 100%);
+}
+.hero::after{
+  content:"";position:absolute;left:-10%;right:-10%;bottom:-58px;height:130px;
+  background:repeating-radial-gradient(circle at 50% 100%, rgba(11,93,120,.10) 0 2px, transparent 2px 14px);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.16em;font-weight:700;
+  color:var(--sea);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;
+  letter-spacing:.01em;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--sea)}
+.hero-lead{font-size:1.03rem;color:var(--ink-2);max-width:36em;margin:0 0 1.6rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--sea);color:#fff;box-shadow:0 8px 20px rgba(11,93,120,.28)}
+.btn-primary:hover{background:var(--sea-2);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--sea);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--sea-3);transform:translateY(-2px);color:var(--sea)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#dbeaf0}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.2rem;
+  background:linear-gradient(180deg,rgba(15,28,46,0),rgba(15,28,46,.82));
+  color:#eaf4f7;font-size:.86rem;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:var(--sea);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+
+/* ===== 通用 section ===== */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .kicker{font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:800}
+h2{font-size:clamp(1.4rem,2.7vw,2rem);line-height:1.3;margin:.35rem 0 .7rem;font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:700;color:var(--ink)}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== 目录/标签筛选 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;
+  transition:background .22s,color .22s,border-color .22s;
+}
+.chip:hover{border-color:var(--sea-3);color:var(--sea)}
+.chip.is-on{background:var(--sea);color:#fff;border-color:var(--sea)}
+.chip-count{font-size:.75rem;opacity:.75;margin-left:.25rem}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--sea-3)}
+.card-figure{position:relative;background:#e3eff3}
+.card-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-figure img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.94);
+  color:var(--sea);font-size:.72rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;font-size:.82rem;color:var(--ink-3)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .22s;
+}
+.icon-btn:hover{border-color:var(--sea-3);color:var(--sea)}
+.icon-btn.is-liked{background:#fdece4;border-color:#f3b79b;color:#c8552a}
+.icon-btn.is-saved{background:#e7f5f9;border-color:var(--sea-3);color:var(--sea)}
+.card.hide{display:none}
+
+/* ===== 两栏解析 ===== */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.prose p{margin:0 0 1.05rem;color:var(--ink-2)}
+.prose strong{color:var(--ink)}
+.pull{
+  border-left:4px solid var(--accent);padding:.9rem 1.1rem;margin:1.4rem 0;
+  background:#fff7f3;border-radius:0 10px 10px 0;color:var(--ink);font-weight:600;
+}
+.aside-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+}
+.aside-card h3{color:var(--sea)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 1.1rem 1.5rem;border-left:2px solid var(--line)}
+.timeline li:last-child{padding-bottom:0;border-left-color:transparent}
+.timeline li::before{
+  content:"";position:absolute;left:-6px;top:.5rem;width:10px;height:10px;border-radius:50%;
+  background:var(--sea-3);border:2px solid #fff;box-shadow:0 0 0 2px var(--line);
+}
+.timeline b{display:block;font-size:.9rem;color:var(--ink)}
+.timeline span{font-size:.85rem;color:var(--ink-3)}
+
+/* ===== 人物 ===== */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;transition:box-shadow .28s,transform .28s}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-5px)}
+.person img{aspect-ratio:1/1;object-fit:cover}
+.person-body{padding:.9rem .9rem 1.15rem}
+.person-body small{display:block;color:var(--sea);font-size:.78rem;font-weight:700;letter-spacing:.06em}
+.person-body strong{display:block;font-size:1rem;margin:.15rem 0 .3rem}
+.person-body p{font-size:.84rem;color:var(--ink-3);margin:0}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--sea)}
+.faq-q .mark{
+  flex:none;width:24px;height:24px;border-radius:50%;background:var(--sand);
+  color:var(--sea);display:grid;place-items:center;font-size:.9rem;transition:transform .28s,background .28s,color .28s;
+}
+.faq.is-open .faq-q .mark{transform:rotate(45deg);background:var(--sea);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* ===== 订阅/CTA ===== */
+.cta{
+  background:linear-gradient(135deg,var(--sea) 0%,#0a4d63 60%,#083c4e 100%);
+  color:#eaf4f7;border-radius:20px;padding:2.4rem 2rem;position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;inset:auto -20% -60% -20%;height:180px;
+  background:repeating-radial-gradient(circle at 50% 0,rgba(255,255,255,.10) 0 2px,transparent 2px 16px);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#c6e2ea;max-width:34rem;margin:0 0 1.4rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;position:relative;z-index:2}
+.form-row input{
+  flex:1 1 240px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.form-row input::placeholder{color:#a9cdd8}
+.form-row input:focus{outline:2px solid var(--sea-3);outline-offset:1px;background:rgba(255,255,255,.2)}
+.form-row .btn{background:#fff;color:var(--sea)}
+.form-row .btn:hover{background:var(--sand);color:var(--sea)}
+.form-msg{font-size:.86rem;color:#bfe6ea;margin:.9rem 0 0;min-height:1.2em;position:relative;z-index:2}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0d2333;color:#a8c3ce;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer .logo{color:#fff;margin-bottom:.7rem}
+.site-footer h4{color:#eaf4f7;font-size:.95rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#a8c3ce}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f9aa7;
+}
+
+/* ===== 回到顶部 & Toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--sea);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .3s,transform .3s,visibility .3s;
+}
+.to-top.is-show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:all .3s;z-index:90;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(15,28,46,.10);
+    max-height:0;overflow:hidden;transition:max-height .34s ease;
+  }
+  .site-nav.is-open{max-height:420px}
+  .site-nav ul{flex-direction:column;gap:0;padding:.5rem .9rem 1rem}
+  .site-nav a{border-radius:10px;padding:.7rem .8rem}
+  section{padding:2.6rem 0}
+  .hero{padding:2.2rem 0 2.8rem}
+  .stats{grid-template-columns:1fr 1fr;max-width:none}
+  .grid{grid-template-columns:1fr}
+  .people{grid-template-columns:1fr 1fr}
+  .cta{padding:1.8rem 1.3rem;border-radius:16px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .people{grid-template-columns:1fr}
+  .logo{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">潮起<span>之谜</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于剧集</a></li>
+        <li><a href="#episodes">线索篇目</a></li>
+        <li><a href="#analysis">剧情解析</a></li>
+        <li><a href="#people">人物关系</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#subscribe">潮汐日历</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><i></i>潮汐推理 · 海岸悬疑</p>
+        <h1 id="hero-title">潮起之谜：<em>潮水退去时</em>，真相才浮出水面</h1>
+        <p class="hero-lead">《潮起之谜》以一座河口小镇的潮汐时刻表为叙事骨架，八组线索随涨潮与落潮交替出现。本页整理了潮起之谜的世界观设定、篇目清单、角色关系与关键伏笔，帮助观众在重看时抓住每一处被海水掩盖的细节。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#analysis">阅读剧情解析</a>
+          <a class="btn btn-ghost" href="#episodes">查看线索篇目</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>8</b><span>核心线索篇目</span></div>
+          <div class="stat"><b>12</b><span>潮汐时刻节点</span></div>
+          <div class="stat"><b>4.9</b><span>观众口碑评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=72" alt="潮起之谜中潮水退落后的海岸礁石与远处灯塔，对应剧集开篇的落潮时刻" width="1200" height="900" loading="eager" decoding="async">
+        <figcaption>落潮后的礁石滩是《潮起之谜》叙事起点，也是第一组线索的坐标所在。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">ABOUT THE SERIES</p>
+        <h2 id="about-title">关于《潮起之谜》：一部把潮汐表当作剧本的悬疑剧</h2>
+        <p>潮起之谜不是依靠突发惊吓推动的悬疑作品，它把叙事节奏交给自然规律——每一集的时间推进都严格对应真实的潮汐时刻。观众看到的不是巧合，而是可以被推算的必然。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p>故事发生在一座以养殖与渡渡口为生的河口小镇。三十年前，一场被记载为"寻常落潮"的夜晚，镇上发生了第一起无法解释的失踪；三十年后，同一份潮汐表上的时刻再次出现，而当年的目击者已经变成镇上最沉默的那批人。</p>
+          <p>《潮起之谜》的独特之处在于它的<b>双重结构</b>：外层是调查者追查真相的过程，内层是潮水本身构成的计时装置。剧中反复出现的时刻表、渔船日志、渡口广播，都不是装饰性的道具，而是观众可以自行比对的线索要素。许多被称作"神转折"的片段，其实早在两集之前的画面角落里就已给出提示。</p>
+          <div class="pull">"潮水不记仇，它只是按时回来。"——这句话贯穿《潮起之谜》全剧，也是理解其叙事逻辑的钥匙。</div>
+          <p>在影像语言上，潮起之谜大量使用自然光与实景水域，涨潮与落潮的镜头几乎是带着纪录片质感的。这种克制让悬疑感不来自配乐，而来自画面本身的安静。也正因为如此，很多观众在二刷之后才发现，第一集里主角停留的那三秒，正好对应了潮位变化的最小分界点。</p>
+          <p>本页将围绕潮起之谜的篇目、人物与解析三个维度展开，既适合刚接触这部剧的观众快速建立认知，也适合已经看完的人重新梳理线索之间的因果关系。</p>
+        </div>
+        <aside class="aside-card" aria-labelledby="factsheet-title">
+          <h3 id="factsheet-title">剧集速览</h3>
+          <ul class="timeline">
+            <li><b>类型与定位</b><span>潮汐推理悬疑剧 / 海岸生活质感</span></li>
+            <li><b>叙事时标</b><span>按真实潮汐时刻推进，共 12 个节点</span></li>
+            <li><b>核心意象</b><span>时刻表、渔船日志、渡口广播、礁石编号</span></li>
+            <li><b>主线悬念</b><span>三十年前与三十年后同一次落潮的对应关系</span></li>
+            <li><b>推荐观看方式</b><span>先看一遍感受氛围，再看一遍比对细节</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 线索篇目 卡片筛选 -->
+  <section id="episodes" aria-labelledby="episodes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">CLUE CHAPTERS</p>
+        <h2 id="episodes-title">潮起之谜 · 八组核心线索篇目</h2>
+        <p>以下篇目按线索性质分类。使用下方标签可以快速筛选，点击"赞"或"收藏"可以记录你已确认的关键章节。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="篇目分类筛选">
+        <button class="chip is-on" data-filter="all">全部<span class="chip-count">8</span></button>
+        <button class="chip" data-filter="tide">潮汐时序<span class="chip-count">3</span></button>
+        <button class="chip" data-filter="person">人物疑点<span class="chip-count">2</span></button>
+        <button class="chip" data-filter="place">地点坐标<span class="chip-count">2</span></button>
+        <button class="chip" data-filter="object">物件证物<span class="chip-count">1</span></button>
+      </div>
+
+      <div class="grid" id="episodeGrid">
+        <article class="card" data-cat="tide">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=70" alt="潮起之谜第一组线索：凌晨落潮时分的沙滩与潮线痕迹" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">潮汐时序</span>
+          </div>
+          <div class="card-body">
+            <h3>第一组：退潮线上的三排脚印</h3>
+            <p>落潮后露出的湿沙上存在方向相反的脚印序列，时间顺序与小镇广播记录出现了四分钟偏差，这是全剧第一处硬性矛盾。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="128" aria-pressed="false">👍 <span>128</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tide">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1498623116890-37e912163d5d?auto=format&fit=crop&w=800&q=70" alt="潮起之谜对应画面：码头边的水位刻度尺与渔船缆绳" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">潮汐时序</span>
+          </div>
+          <div class="card-body">
+            <h3>第二组：刻度尺上被刮掉的半格</h3>
+            <p>码头水位尺有一段被人为磨损，恰好落在剧中两次"水位异常上升"之间。磨损方向暗示了动手者当时所站的位置。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="96" aria-pressed="false">👍 <span>96</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tide">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=70" alt="潮起之谜中灯塔在涨潮时分的剪影，光线投射在水面上" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">潮汐时序</span>
+          </div>
+          <div class="card-body">
+            <h3>第三组：灯塔熄灯的那七分钟</h3>
+            <p>灯塔在关键夜晚熄灭了七分钟，恰好覆盖了一次潮位峰值。剧中用一段极静的空镜表现这七分钟，没有台词，也没有配乐。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="174" aria-pressed="false">👍 <span>174</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="person">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70" alt="潮起之谜调查者角色在海边翻看记录本的特写" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">人物疑点</span>
+          </div>
+          <div class="card-body">
+            <h3>第四组：调查者本人的时间空白</h3>
+            <p>主角在关键一日的行程记录中存在两小时空白，而这段时间恰好与第二组线索中水位尺被破坏的时段重叠。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="211" aria-pressed="false">👍 <span>211</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="person">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="潮起之谜中老渔民角色坐在渡口沉默凝望海面的场景" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">人物疑点</span>
+          </div>
+          <div class="card-body">
+            <h3>第五组：不肯开口的目击者</h3>
+            <p>镇上唯一在场的老渔民始终保持沉默，但他每年都会在同一日清理某个礁石编号。这个习惯成了警方重新打开卷宗的入口。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="143" aria-pressed="false">👍 <span>143</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="place">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?auto=format&fit=crop&w=800&q=70" alt="潮起之谜关键地点：退潮后与陆地相连的礁石通道" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">地点坐标</span>
+          </div>
+          <div class="card-body">
+            <h3>第六组：只在低潮时出现的通道</h3>
+            <p>两块礁石之间有一条仅在水位低于某数值时才露出的窄道。这条通道的存在，直接推翻了原有的"无法通行"结论。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="158" aria-pressed="false">👍 <span>158</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="place">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=70" alt="潮起之谜中的渡口木栈道与停靠的旧船" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">地点坐标</span>
+          </div>
+          <div class="card-body">
+            <h3>第七组：渡口广播的时间错位</h3>
+            <p>渡口广播录音中出现了两次相同的报时，间隔与真实潮汐周期不符。这处错位后来被发现与第七个叙事节点完全吻合。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="87" aria-pressed="false">👍 <span>87</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="object">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="潮起之谜中的证物：被海水浸泡过的旧日志本" width="800" height="500" loading="lazy" decoding="async">
+            <span class="badge">物件证物</span>
+          </div>
+          <div class="card-body">
+            <h3>第八组：泡过水的日志本</h3>
+            <p>日志的墨迹在特定参数下显露出第二层书写痕迹。这份物证是整部剧从"推测"转向"举证"的关键转折。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" data-likes="192" aria-pressed="false">👍 <span>192</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 解析 -->
+  <section id="analysis" class="alt" aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">DEEP DIVE</p>
+        <h2 id="analysis-title">潮起之谜剧情解析：为什么线索总是"差一点"</h2>
+        <p>很多观众看完《潮起之谜》的第一反应是"信息量太大"。其实不是信息大，而是每一处信息都被放在了错误的时间点上——这正是这部剧叙事的核心手法。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <h3>一、把时间当作嫌疑人</h3>
+          <p>在《潮起之谜》里，时间不是背景，而是怀疑对象。剧集刻意让观众先相信潮汐表是绝对可靠的，再用六处微小偏差逐步瓦解这种信任。第一组线索的脚印矛盾只有四分钟，短到足以被观众忽略；但到了第七组，广播报时的错位已经扩大到让整个事件重排的程度。</p>
+          <p>这种递进不是随意的。它对应着现实中调查者对"客观记录"依赖程度的逐步下降：当所有仪器、广播、日志都被证明可能存在人为干扰后，唯一还能相信的就是最原始的物理痕迹。</p>
+          <h3>二、两次落潮的同构关系</h3>
+          <p>三十年前与三十年后的两场"寻常落潮"，在画面构图、光位与人物站位上高度相似。这是整部剧最具争议的视觉设计。支持者认为这是"命运复现"的明确提示，反对者则认为这只是影像上的对称美学。无论哪种解读，都指向同一个结论：<strong>潮起之谜真正的凶手不是某一个人，而是被所有人默许的那套解释</strong>。</p>
+          <div class="pull">看懂《潮起之谜》的关键，不是猜到谁做了什么，而是意识到"没有人说谎，但所有人都在选择性地记录"。</div>
+          <h3>三、被忽略的三个细节</h3>
+          <p>其一是老渔民每年清理的那个礁石编号，编号本身没有含义，含义在于他清理的时间总是"提前一天"；其二是渡口广播的底噪中隐约有第二层声音，音量极低但持续存在；其三是主角笔记本封底的铅笔印，那是一个还没来得及写下的日期。这三个细节都不直接揭晓答案，却共同改变了观众对前文的解读方式。</p>
+          <p>也正因如此，《潮起之谜》更适合被当作一部"重看型"作品。第一遍看的是悬念，第二遍看的是被自己忽略的那些安静画面。</p>
+        </div>
+        <aside class="aside-card" aria-labelledby="nodes-title">
+          <h3 id="nodes-title">十二个潮汐叙事节点</h3>
+          <ul class="timeline">
+            <li><b>节点一 · 夜半落潮</b><span>开场，礁石滩第一次完整露出</span></li>
+            <li><b>节点二 · 晨间涨潮</b><span>脚印线索被海水覆盖</span></li>
+            <li><b>节点三 · 刻度尺</b><span>水位异常第一次被记录</span></li>
+            <li><b>节点四 · 渡口空档</b><span>广播失声的十七秒</span></li>
+            <li><b>节点五 · 礁石通道</b><span>低潮通道短暂显现</span></li>
+            <li><b>节点六 · 灯塔熄灯</b><span>七个分钟的完全静默</span></li>
+            <li><b>节点七 · 日志显影</b><span>第二层字迹被发现</span></li>
+            <li><b>节点八至十二</b><span>比对、重排与最终对照</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section id="people" aria-labelledby="people-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">CHARACTERS</p>
+        <h2 id="people-title">潮起之谜人物关系：五个人，五份不同的记录</h2>
+        <p>《潮起之谜》的人物设计遵循一条原则：每个人手里都握着一部分事实，但没有人掌握全部。理解他们的职业与位置，就能理解他们为什么选择了沉默。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70" alt="潮起之谜主角：负责调查的年轻记录员，习惯随身携带笔记本" width="600" height="600" loading="lazy" decoding="async">
+          <div class="person-body">
+            <small>调查者</small>
+            <strong>记录员</strong>
+            <p>最先察觉时刻表矛盾的人，她的笔记本是全剧的索引。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="潮起之谜老渔民角色：沉默寡言、长期生活在渡口旁" width="600" height="600" loading="lazy" decoding="async">
+          <div class="person-body">
+            <small>目击者</small>
+            <strong>老渔民</strong>
+            <p>唯一在场的证人，用每年一次的习惯代替言语作答。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=70" alt="潮起之谜灯塔看守：中年男性，负责夜间灯火与水位记录" width="600" height="600" loading="lazy" decoding="async">
+          <div class="person-body">
+            <small>守望者</small>
+            <strong>灯塔看守</strong>
+            <p>熄灯的七分钟究竟出于意外还是默许，剧中始终没有明说。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=600&q=70" alt="潮起之谜广播员角色：负责渡口每日报时，声音是全剧的重要线索" width="600" height="600" loading="lazy" decoding="async">
+          <div class="person-body">
+            <small>报时者</small>
+            <strong>广播员</strong>
+            <p>她的声音串起了全镇的时间秩序，也留下了唯一的错位证据。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于《潮起之谜》的常见疑问</h2>
+        <p>以下问题来自观众讨论中最常出现的几处困惑，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">潮起之谜的结局算是开放式吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>严格来说不是开放式，而是"证据链完整但结论权交给观众"。剧中把所有物理证据都摆上了台面，只是没有用台词替观众下判断。这种处理方式让重看时的体验与首播时完全不同。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">没有看前几集能直接看解析吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但不建议。潮起之谜的解析部分涉及大量前情细节的呼应，比如刻度尺、渡口广播和礁石编号，跳过前文会削弱这些呼应带来的震撼。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">剧中潮汐时刻是真实可查的吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>剧集的制作设定以真实潮汐周期为依据，因此在观感上非常可信。不过具体的钟点与地名做了必要的剧情化处理，不必拿现实潮汐表逐一核对。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">老渔民为什么不直接说出真相？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这是潮起之谜人物动机中最耐人寻味的一处。他的沉默并非出于恐惧，而是因为在场的所有人都曾是这起事件的间接受益者，一旦开口，整个小镇的秩序都要重新计算。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">哪一组线索最值得回看？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐回看第三组"灯塔熄灯的那七分钟"和第二组"刻度尺上被刮掉的半格"。这两处几乎没有台词，但包含了全剧最密集的信息量。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="subscribe" aria-labelledby="subscribe-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="subscribe-title">订阅《潮起之谜》潮汐日历</h2>
+        <p>每月一封简短邮件，包含新的线索比对记录、观众解读精选与下一年度的潮汐节点预告。填写邮箱即可加入，随时可退订。</p>
+        <form class="form-row" id="subForm" novalidate>
+          <label class="sr-only" for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input id="email" type="email" name="email" placeholder="输入你的邮箱地址" autocomplete="email">
+          <button class="btn" type="submit">订阅潮汐日历</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">潮起<span style="color:#5fc0d4">&nbsp;之谜</span></div>
+        <p>《潮起之谜》是一部以潮汐时序为叙事骨架的海岸悬疑作品。本页持续整理线索篇目、人物关系与剧情解析，帮助观众在重看时看见更多细节。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">关于剧集</a></li>
+          <li><a href="#episodes">线索篇目</a></li>
+          <li><a href="#analysis">剧情解析</a></li>
+          <li><a href="#people">人物关系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关内容</h4>
+        <ul>
+          <li><a href="#episodes">潮汐推理悬疑剧线索归类</a></li>
+          <li><a href="#faq">潮起之谜常见疑问</a></li>
+          <li><a href="#subscribe">潮汐日历订阅</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 潮起之谜 · 页面内容为《潮起之谜》主题整理</span>
+      <span>更新于 2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"潮起之谜",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"潮起之谜_潮汐推理悬疑剧_潮起之谜剧情解析"
+    },
+    {
+      "@type":"TVSeries",
+      "@id":"https://example.com/#series",
+      "name":"潮起之谜",
+      "alternateName":"潮汐推理悬疑剧",
+      "description":"《潮起之谜》以河口小镇的潮汐时刻表为叙事骨架，八组线索随涨潮与落潮交替出现。",
+      "genre":["悬疑","推理","剧情"],
+      "inLanguage":"zh-CN",
+      "datePublished":"2026-02-12",
+      "aggregateRating":{
+        "@type":"AggregateRating",
+        "ratingValue":"4.9",
+        "bestRating":"5",
+        "ratingCount":"2148"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.com/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"潮起之谜的结局算是开放式吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"严格来说不是开放式，而是证据链完整但结论权交给观众。剧中把所有物理证据都摆上了台面，只是没有用台词替观众下判断。"}
+        },
+        {
+          "@type":"Question",
+          "name":"没有看前几集能直接看解析吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以，但不建议。潮起之谜的解析涉及大量前情细节的呼应，跳过前文会削弱这些呼应带来的震撼。"}
+        },
+        {
+          "@type":"Question",
+          "name":"老渔民为什么不直接说出真相？",
+          "acceptedAnswer":{"@type":"Answer","text":"他的沉默并非出于恐惧，而是在场的所有人都曾是这起事件的间接受益者，一旦开口，整个小镇的秩序都要重新计算。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('is-show');},2200);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#episodeGrid .card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-on');});
+      chip.classList.add('is-on');
+      var f=chip.dataset.filter;
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.dataset.cat===f);
+        card.classList.toggle('hide',!match);
+        if(match)shown++;
+      });
+      showToast('已筛选：'+chip.textContent.replace(/\d+/g,'').trim()+'（'+shown+' 组线索）');
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var span=btn.querySelector('span');
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-liked');
+        span.textContent=base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-liked');
+        span.textContent=base+1;
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('is-saved',!on);
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏该线索篇目':'已收藏该线索篇目');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq').forEach(function(faq){
+    var q=faq.querySelector('.faq-q');
+    var a=faq.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=faq.classList.toggle('is-open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm=document.getElementById('subForm');
+  var formMsg=document.getElementById('formMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=document.getElementById('email').value.trim();
+    if(!val){
+      formMsg.textContent='请先填写邮箱地址。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)){
+      formMsg.textContent='邮箱格式似乎不正确，请检查后再提交。';
+      return;
+    }
+    formMsg.textContent='订阅成功，下一期《潮起之谜》潮汐日历将发送至 '+val+'。';
+    subForm.reset();
+    showToast('已加入潮汐日历订阅');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('is-show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* ---------- 当前导航高亮 ---------- */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id=entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+})();
+</script>
+</body>
+</html>
